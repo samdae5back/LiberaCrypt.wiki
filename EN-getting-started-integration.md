@@ -1,4 +1,4 @@
-[English](EN-getting-started-integration)
+[English](EN-getting-started-integration) · [한국어](KO-getting-started-integration) · [日本語](JA-getting-started-integration)
 
 > Canonical source: the English Markdown documentation in the main repository.
 

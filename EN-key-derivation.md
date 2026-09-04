@@ -1,4 +1,4 @@
-[English](EN-key-derivation)
+[English](EN-key-derivation) · [한국어](KO-key-derivation) · [日本語](JA-key-derivation)
 
 > Canonical source: the English Markdown documentation in the main repository.
 

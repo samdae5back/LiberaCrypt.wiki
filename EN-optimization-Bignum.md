@@ -1,4 +1,4 @@
-[English](EN-optimization-Bignum)
+[English](EN-optimization-Bignum) · [한국어](KO-optimization-Bignum) · [日本語](JA-optimization-Bignum)
 
 > Canonical source: the English Markdown documentation in the main repository.
 

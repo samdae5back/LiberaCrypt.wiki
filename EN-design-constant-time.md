@@ -1,4 +1,4 @@
-[English](EN-design-constant-time)
+[English](EN-design-constant-time) · [한국어](KO-design-constant-time) · [日本語](JA-design-constant-time)
 
 > Canonical source: the English Markdown documentation in the main repository.
 

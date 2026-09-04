@@ -1,4 +1,4 @@
-[English](EN-development-testing)
+[English](EN-development-testing) · [한국어](KO-development-testing) · [日本語](JA-development-testing)
 
 > Canonical source: the English Markdown documentation in the main repository.
 

@@ -1,4 +1,4 @@
-[English](EN-optimization-Ed25519)
+[English](EN-optimization-Ed25519) · [한국어](KO-optimization-Ed25519) · [日本語](JA-optimization-Ed25519)
 
 > Canonical source: the English Markdown documentation in the main repository.
 

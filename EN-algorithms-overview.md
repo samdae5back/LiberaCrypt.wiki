@@ -1,4 +1,4 @@
-[English](EN-algorithms-overview)
+[English](EN-algorithms-overview) · [한국어](KO-algorithms-overview) · [日本語](JA-algorithms-overview)
 
 > Canonical source: the English Markdown documentation in the main repository.
 

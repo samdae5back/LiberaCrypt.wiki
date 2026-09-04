@@ -1,4 +1,4 @@
-[English](EN-optimization-ML-KEM-Barrett)
+[English](EN-optimization-ML-KEM-Barrett) · [한국어](KO-optimization-ML-KEM-Barrett) · [日本語](JA-optimization-ML-KEM-Barrett)
 
 > Canonical source: the English Markdown documentation in the main repository.
 

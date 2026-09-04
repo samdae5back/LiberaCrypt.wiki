@@ -1,4 +1,4 @@
-[English](EN-optimization-README)
+[English](EN-optimization-README) · [한국어](KO-optimization-README) · [日本語](JA-optimization-README)
 
 > Canonical source: the English Markdown documentation in the main repository.
 

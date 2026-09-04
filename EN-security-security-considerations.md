@@ -1,4 +1,4 @@
-[English](EN-security-security-considerations)
+[English](EN-security-security-considerations) · [한국어](KO-security-security-considerations) · [日本語](JA-security-security-considerations)
 
 > Canonical source: the English Markdown documentation in the main repository.
 

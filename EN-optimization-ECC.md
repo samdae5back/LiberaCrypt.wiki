@@ -1,4 +1,4 @@
-[English](EN-optimization-ECC)
+[English](EN-optimization-ECC) · [한국어](KO-optimization-ECC) · [日本語](JA-optimization-ECC)
 
 > Canonical source: the English Markdown documentation in the main repository.
 

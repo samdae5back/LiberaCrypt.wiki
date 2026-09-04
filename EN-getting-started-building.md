@@ -1,4 +1,4 @@
-[English](EN-getting-started-building)
+[English](EN-getting-started-building) · [한국어](KO-getting-started-building) · [日本語](JA-getting-started-building)
 
 > Canonical source: the English Markdown documentation in the main repository.
 

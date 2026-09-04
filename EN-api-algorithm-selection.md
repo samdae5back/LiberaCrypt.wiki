@@ -1,4 +1,4 @@
-[English](EN-api-algorithm-selection)
+[English](EN-api-algorithm-selection) · [한국어](KO-api-algorithm-selection) · [日本語](JA-api-algorithm-selection)
 
 > Canonical source: the English Markdown documentation in the main repository.
 

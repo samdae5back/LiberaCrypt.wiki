@@ -1,4 +1,4 @@
-[English](EN-security-legacy-algorithms)
+[English](EN-security-legacy-algorithms) · [한국어](KO-security-legacy-algorithms) · [日本語](JA-security-legacy-algorithms)
 
 > Canonical source: the English Markdown documentation in the main repository.
 

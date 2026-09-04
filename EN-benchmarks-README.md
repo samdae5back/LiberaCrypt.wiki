@@ -1,4 +1,4 @@
-[English](EN-benchmarks-README)
+[English](EN-benchmarks-README) · [한국어](KO-benchmarks-README) · [日本語](JA-benchmarks-README)
 
 > Canonical source: the English Markdown documentation in the main repository.
 
